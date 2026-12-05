@@ -38,11 +38,11 @@ Commands
 
 Type these commands in your chat window.
 
-###To enable:##
+### To enable
 
     /rocku enable 
 
-###To disable:##
+### To disable
 
     /rocku disable
 
